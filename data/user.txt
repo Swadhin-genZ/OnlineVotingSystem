@@ -1,0 +1,21 @@
+Name:Amina Rahman
+NId Number:1000000001
+Password:demo123
+Gender:Female
+Age:24
+Birth Date:12/Mar/2000
+*
+Name:Karim Hossain
+NId Number:1000000002
+Password:demo123
+Gender:Male
+Age:31
+Birth Date:5/Aug/1993
+*
+Name:Nadia Islam
+NId Number:1000000003
+Password:demo123
+Gender:Female
+Age:27
+Birth Date:20/Jan/1997
+*
